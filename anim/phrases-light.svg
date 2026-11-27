@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="40" viewBox="0 0 440 40" role="img" aria-label="Étudiant en BUT Informatique · Data · BI · IA · Je cherche un stage de fin d’études">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="40" viewBox="0 0 440 40" role="img" aria-label="Étudiant en BUT Informatique · Data · BI · IA · Après le BUT : un master data et IA">
 <style>text{font:18px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#4054d6}
 @keyframes l0{0%,0.00%{width:0}10.00%,25.00%{width:305px}29.17%,100%{width:0}}
 #c0{animation:l0 12s steps(28) infinite}
@@ -16,6 +16,6 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}#c1{width:200px}}</style>
 <g transform="translate(4 0)"><clipPath id="p0"><rect id="c0" x="63" y="0" width="0" height="40"/></clipPath><text x="63" y="27" clip-path="url(#p0)">Étudiant en BUT Informatique</text>
 <clipPath id="p1"><rect id="c1" x="140" y="0" width="0" height="40"/></clipPath><text x="140" y="27" clip-path="url(#p1)">Data · BI · IA</text>
-<clipPath id="p2"><rect id="c2" x="25" y="0" width="0" height="40"/></clipPath><text x="25" y="27" clip-path="url(#p2)">Je cherche un stage de fin d’études</text>
+<clipPath id="p2"><rect id="c2" x="25" y="0" width="0" height="40"/></clipPath><text x="25" y="27" clip-path="url(#p2)">Après le BUT : un master data et IA</text>
 <g style="animation:v0 12s step-end infinite;opacity:0"><g style="animation:k0 12s steps(28) infinite"><rect x="65.4" y="9" width="2" height="22" fill="#4054d6" class="cur"/></g></g><g style="animation:v1 12s step-end infinite;opacity:0"><g style="animation:k1 12s steps(14) infinite"><rect x="141.7" y="9" width="2" height="22" fill="#4054d6" class="cur"/></g></g><g style="animation:v2 12s step-end infinite;opacity:0"><g style="animation:k2 12s steps(35) infinite"><rect x="27.25" y="9" width="2" height="22" fill="#4054d6" class="cur"/></g></g></g>
 </svg>

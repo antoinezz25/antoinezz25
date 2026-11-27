@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="anim/phrases-dark.svg">
-    <img src="anim/phrases-light.svg" alt="Étudiant en BUT Informatique · Data, BI, IA · Je cherche un stage de fin d'études" height="40">
+    <img src="anim/phrases-light.svg" alt="Étudiant en BUT Informatique · Data, BI, IA · Après le BUT : un master data et IA" height="40">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 Étudiant en 3ᵉ année de BUT Informatique à l'IUT Nord Franche-Comté, à Belfort.
 J'aime partir de données brutes pour en faire quelque chose d'utile : un flux, un tableau de bord, une prévision.
 
-- 🔎 Je cherche un **stage de fin d'études en data, BI ou IA**
+- 🎓 Après le BUT, je vise une **poursuite d'études en data et IA** (master ou école d'ingénieurs)
 - 🏢 Stage de 2ᵉ année à la **DSIN de l'Université Marie et Louis Pasteur** (flux ETL et BI)
 - ⚽ 8 ans de foot en club, et des jeux d'aventure, de rôle et de gestion
 
@@ -60,4 +60,4 @@ Et aussi : Talend / Talaxie, Business Objects, QlikSense, Swagger, Cucumber, Mer
   </picture>
 </p>
 
-<p align="center"><sub>Une offre de stage ou une question ? <a href="mailto:antoine.duarte@edu.univ-fcomte.fr">Écrivez-moi</a>.</sub></p>
+<p align="center"><sub>Une question ou envie d'échanger ? <a href="mailto:antoine.duarte@edu.univ-fcomte.fr">Écrivez-moi</a>.</sub></p>
