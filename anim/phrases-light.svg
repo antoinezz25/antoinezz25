@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="40" viewBox="0 0 440 40" role="img" aria-label="Étudiant en BUT Informatique · Data · BI · IA · Je cherche un stage de fin d’études">
+<style>text{font:18px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#4054d6}
+@keyframes l0{0%,0.00%{width:0}10.00%,25.00%{width:305px}29.17%,100%{width:0}}
+#c0{animation:l0 12s steps(28) infinite}
+@keyframes k0{0%,0.00%{transform:translateX(0)}10.00%,25.00%{transform:translateX(305px)}29.17%,100%{transform:translateX(0)}}
+@keyframes l1{0%,33.33%{width:0}43.33%,58.33%{width:153px}62.50%,100%{width:0}}
+#c1{animation:l1 12s steps(14) infinite}
+@keyframes k1{0%,33.33%{transform:translateX(0)}43.33%,58.33%{transform:translateX(153px)}62.50%,100%{transform:translateX(0)}}
+@keyframes l2{0%,66.67%{width:0}76.67%,91.67%{width:382px}95.83%,100%{width:0}}
+#c2{animation:l2 12s steps(35) infinite}
+@keyframes k2{0%,66.67%{transform:translateX(0)}76.67%,91.67%{transform:translateX(382px)}95.83%,100%{transform:translateX(0)}}
+@keyframes v0{0%,0.00%{opacity:0}0.08%,33.25%{opacity:1}33.33%,100%{opacity:0}}
+@keyframes v1{0%,33.33%{opacity:0}33.42%,66.58%{opacity:1}66.67%,100%{opacity:0}}
+@keyframes v2{0%,66.67%{opacity:0}66.75%,99.92%{opacity:1}100.00%,100%{opacity:0}}
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#c1{width:200px}}</style>
+<g transform="translate(4 0)"><clipPath id="p0"><rect id="c0" x="63" y="0" width="0" height="40"/></clipPath><text x="63" y="27" clip-path="url(#p0)">Étudiant en BUT Informatique</text>
+<clipPath id="p1"><rect id="c1" x="140" y="0" width="0" height="40"/></clipPath><text x="140" y="27" clip-path="url(#p1)">Data · BI · IA</text>
+<clipPath id="p2"><rect id="c2" x="25" y="0" width="0" height="40"/></clipPath><text x="25" y="27" clip-path="url(#p2)">Je cherche un stage de fin d’études</text>
+<g style="animation:v0 12s step-end infinite;opacity:0"><g style="animation:k0 12s steps(28) infinite"><rect x="65.4" y="9" width="2" height="22" fill="#4054d6" class="cur"/></g></g><g style="animation:v1 12s step-end infinite;opacity:0"><g style="animation:k1 12s steps(14) infinite"><rect x="141.7" y="9" width="2" height="22" fill="#4054d6" class="cur"/></g></g><g style="animation:v2 12s step-end infinite;opacity:0"><g style="animation:k2 12s steps(35) infinite"><rect x="27.25" y="9" width="2" height="22" fill="#4054d6" class="cur"/></g></g></g>
+</svg>

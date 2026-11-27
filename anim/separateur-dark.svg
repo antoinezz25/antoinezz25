@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="12" viewBox="0 0 800 12" aria-hidden="true">
+<style>.s{animation:move 7s ease-in-out infinite alternate}@keyframes move{from{transform:translateX(0)}to{transform:translateX(740px)}}
+@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<rect x="0" y="5.5" width="800" height="1" fill="#30363d"/><rect class="s" x="0" y="4.5" width="60" height="3" rx="1.5" fill="#7c8cff"/>
+</svg>
