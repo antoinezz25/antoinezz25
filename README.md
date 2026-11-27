@@ -1,5 +1,5 @@
 <a href="https://antoinezz25.github.io/portfolio/">
-  <img src="banner.png" alt="Antoine Duarte, étudiant en BUT Informatique, data, BI et IA" width="100%">
+  <img src="banner.svg" alt="Antoine Duarte, étudiant en BUT Informatique, data, BI et IA" width="100%">
 </a>
 
 ## Bonjour, je suis Antoine 👋
